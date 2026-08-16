@@ -1,0 +1,2 @@
+# servidor-
+GL gay maldito
